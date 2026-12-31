@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" role="img" aria-labelledby="title description">
+  <title id="title">One message, two subscribers</title>
+  <desc id="description">The sender writes to /app/chat. Spring sends the result to /topic/general/messages, which both browser tabs subscribe to.</desc>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect x="0" y="0" width="720" height="220" rx="0" fill="#F6F9FC"/>
+    <rect x="24" y="69" width="126" height="72" rx="10" fill="#E0ECFB"/>
+    <text x="87" y="102" fill="#175595" text-anchor="middle" font-size="20" font-weight="670">Tab A</text>
+    <text x="87" y="125" fill="#175595" text-anchor="middle" font-size="16" font-weight="500">sender</text>
+    <rect x="254" y="69" width="207" height="72" rx="10" fill="#EFE5FB"/>
+    <text x="357.5" y="102" fill="#674098" text-anchor="middle" font-size="20" font-weight="670">ChatController</text>
+    <text x="357.5" y="125" fill="#674098" text-anchor="middle" font-size="16" font-weight="500">Spring Messaging</text>
+    <path d="M155 105L248 105" fill="none" stroke="#61788E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M248 105l-9 -6m9 6l-9 6" fill="none" stroke="#61788E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="200" y="88" fill="#485F74" text-anchor="middle" font-size="17" font-weight="590">/app/chat</text>
+    <path d="M466 105H509V56H563" fill="none" stroke="#086854" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M509 105V154H563" fill="none" stroke="#086854" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M563 56l-9 -6m9 6l-9 6" fill="none" stroke="#086854" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M563 154l-9 -6m9 6l-9 6" fill="none" stroke="#086854" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="509" cy="105" r="4" fill="#086854"/>
+    <rect x="570" y="22" width="126" height="68" rx="10" fill="#D5F2E7"/>
+    <text x="633" y="53" fill="#086854" text-anchor="middle" font-size="20" font-weight="670">Tab A</text>
+    <text x="633" y="76" fill="#086854" text-anchor="middle" font-size="16" font-weight="500">subscriber</text>
+    <rect x="570" y="120" width="126" height="68" rx="10" fill="#D5F2E7"/>
+    <text x="633" y="151" fill="#086854" text-anchor="middle" font-size="20" font-weight="670">Tab B</text>
+    <text x="633" y="174" fill="#086854" text-anchor="middle" font-size="16" font-weight="500">subscriber</text>
+    <path d="M509 154V184H464" fill="none" stroke="#086854" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+    <text x="452" y="190" fill="#086854" text-anchor="end" font-size="18" font-weight="600">/topic/general/messages</text>
+  </g>
+</svg>
