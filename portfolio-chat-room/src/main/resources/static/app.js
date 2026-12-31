@@ -44,7 +44,10 @@ function sendMessage() {
 }
 
 function showNewMessage(message) {
-    $("#messages").append("<tr><td>" + message.author.name + "</td><td>" + message.content + "</td></tr>");
+    const row = $("<tr>");
+    $("<td>").text(message.author.name).appendTo(row);
+    $("<td>").text(message.content).appendTo(row);
+    $("#messages").append(row);
 }
 
 $(function () {

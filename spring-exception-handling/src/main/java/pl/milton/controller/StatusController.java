@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 import pl.milton.model.Status;
 import pl.milton.model.exception.ApiUnstableException;
 
-@RestController("/status")
+@RestController
 public class StatusController {
 
     @GetMapping("/ok")

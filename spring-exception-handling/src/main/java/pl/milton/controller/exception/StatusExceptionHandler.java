@@ -17,7 +17,6 @@ import pl.milton.model.exception.ApiUnstableException;
 public class StatusExceptionHandler extends ResponseEntityExceptionHandler {
 
     @ExceptionHandler(IllegalStateException.class)
-    @ResponseStatus(HttpStatus.NOT_FOUND)
     public ResponseEntity<String> handleUnauthorized(IllegalStateException exception) {
         return ResponseEntity
                 .status(HttpStatus.UNAUTHORIZED)
